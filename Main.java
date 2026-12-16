@@ -21,7 +21,9 @@ public class Main {
                 somaGas++;
             } else if (codigo == 3) {
                 somaDiesel++;
-            }  
+            } else {
+                System.out.println("Código inválido");
+            }
             System.out.print("Informe um código (1, 2, 3) ou 4 para parar: ");
             codigo = sc.nextInt();
         }
